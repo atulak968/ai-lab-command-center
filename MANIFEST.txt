@@ -1,0 +1,13 @@
+AI Lab Command Center - GitHub package
+
+dashboard/gpu-dashboard.py
+user-management/ai-lab-user-manager.py
+screenshots/command-center-live.png
+screenshots/user-management.png
+screenshots/command-center-gpu-processes.png
+README.md
+LICENSE
+.gitignore
+.env.example
+docs/SECURITY.md
+docs/PROJECT.md
